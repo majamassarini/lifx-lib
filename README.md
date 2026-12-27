@@ -4,9 +4,17 @@
 [![codecov](https://codecov.io/gh/majamassarini/lifx-lib/branch/main/graph/badge.svg)](https://codecov.io/gh/majamassarini/lifx-lib)
 [![Documentation Status](https://readthedocs.org/projects/lifx-lib/badge/?version=latest)](https://lifx-lib.readthedocs.io/en/latest/?badge=latest)
 
-A Python 3 library able to encode/decode Lifx (lan) messages.
+A Python 3 library able to encode/decode LIFX (LAN) messages. It is what
+[automate-lifx-plugin](https://github.com/majamassarini/automate-lifx-plugin)
+uses to drive LIFX bulbs for [automate-home](https://github.com/majamassarini/automate-home).
 
 It can be used with an asynchronous or synchronous client.
+
+## Installation
+
+```shell
+pip install lifx-lib
+```
 
 ## Examples
 
@@ -69,13 +77,7 @@ It can be used with an asynchronous or synchronous client.
 ```
 
 
-## Getting Started
-
-```
-pip install lifx-lib
-```
-
-## Diving In
+## Documentation
 
 [Documentation](https://lifx-lib.readthedocs.io/en/latest/?badge=latest)
 
